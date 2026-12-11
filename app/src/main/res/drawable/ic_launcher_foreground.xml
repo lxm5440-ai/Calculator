@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
- <!-- four keypad pills matching in-app colors: green AC, blue operators, pink equals -->
- <path android:fillColor="#B9DDBD" android:pathData="M37,22h0a15,15 0 0,1 15,15v0a15,15 0 0,1 -15,15h0a15,15 0 0,1 -15,-15v0a15,15 0 0,1 15,-15z"/>
- <path android:fillColor="#BDD3E8" android:pathData="M71,22h0a15,15 0 0,1 15,15v0a15,15 0 0,1 -15,15h0a15,15 0 0,1 -15,-15v0a15,15 0 0,1 15,-15z"/>
- <path android:fillColor="#BDD3E8" android:pathData="M37,56h0a15,15 0 0,1 15,15v0a15,15 0 0,1 -15,15h0a15,15 0 0,1 -15,-15v0a15,15 0 0,1 15,-15z"/>
- <path android:fillColor="#E3B7C8" android:pathData="M71,56h0a15,15 0 0,1 15,15v0a15,15 0 0,1 -15,15h0a15,15 0 0,1 -15,-15v0a15,15 0 0,1 15,-15z"/>
- <!-- + -->
- <path android:strokeColor="#222222" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M37,29 L37,45 M29,37 L45,37"/>
+ <!-- four keypad pills, inset with margin so nothing crops at icon edge -->
+ <path android:fillColor="#B9DDBD" android:pathData="M40,28h0a12,12 0 0,1 12,12v0a12,12 0 0,1 -12,12h0a12,12 0 0,1 -12,-12v0a12,12 0 0,1 12,-12z"/>
+ <path android:fillColor="#BDD3E8" android:pathData="M68,28h0a12,12 0 0,1 12,12v0a12,12 0 0,1 -12,12h0a12,12 0 0,1 -12,-12v0a12,12 0 0,1 12,-12z"/>
+ <path android:fillColor="#BDD3E8" android:pathData="M40,56h0a12,12 0 0,1 12,12v0a12,12 0 0,1 -12,12h0a12,12 0 0,1 -12,-12v0a12,12 0 0,1 12,-12z"/>
+ <path android:fillColor="#E3B7C8" android:pathData="M68,56h0a12,12 0 0,1 12,12v0a12,12 0 0,1 -12,12h0a12,12 0 0,1 -12,-12v0a12,12 0 0,1 12,-12z"/>
+ <!-- + centered in pill -->
+ <path android:strokeColor="#222222" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M40,34.5 L40,45.5 M34.5,40 L45.5,40"/>
  <!-- - -->
- <path android:strokeColor="#222222" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M63,37 L79,37"/>
+ <path android:strokeColor="#222222" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M62.5,40 L73.5,40"/>
  <!-- x -->
- <path android:strokeColor="#222222" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M31,65 L43,77 M43,65 L31,77"/>
+ <path android:strokeColor="#222222" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M36,64 L44,72 M44,64 L36,72"/>
  <!-- divide -->
- <path android:strokeColor="#222222" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M63,71 L79,71"/>
- <path android:fillColor="#222222" android:pathData="M71,62 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
- <path android:fillColor="#222222" android:pathData="M71,80 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+ <path android:strokeColor="#222222" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M62.5,68 L73.5,68"/>
+ <path android:fillColor="#222222" android:pathData="M68,61.5 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0"/>
+ <path android:fillColor="#222222" android:pathData="M68,74.5 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0"/>
 </vector>
